@@ -1,0 +1,15 @@
+
+# Fichiers LaTeX : documents de travail
+*.tex
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers temporaires des éditeurs
+.vscode/
